@@ -1,0 +1,14 @@
+D:\ITI .NET\C#\itiSession\itiSession\bin\Debug\net8.0\itiSession.exe
+D:\ITI .NET\C#\itiSession\itiSession\bin\Debug\net8.0\itiSession.deps.json
+D:\ITI .NET\C#\itiSession\itiSession\bin\Debug\net8.0\itiSession.runtimeconfig.json
+D:\ITI .NET\C#\itiSession\itiSession\bin\Debug\net8.0\itiSession.dll
+D:\ITI .NET\C#\itiSession\itiSession\bin\Debug\net8.0\itiSession.pdb
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.AssemblyInfoInputs.cache
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.AssemblyInfo.cs
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.csproj.CoreCompileInputs.cache
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.dll
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\refint\itiSession.dll
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.pdb
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\itiSession.genruntimeconfig.cache
+D:\ITI .NET\C#\itiSession\itiSession\obj\Debug\net8.0\ref\itiSession.dll
